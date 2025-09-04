@@ -1,0 +1,20 @@
+﻿@model List<string>
+
+<h4 class="bg-primary text-white p-2">Sản phẩm mới nhất</h4>
+<div class="row">
+    @foreach (var name in Model)
+    {
+        <div class="col-md-3">
+            <div class="card mb-3">
+                <img src="https://alobuy.vn/uploads/products/500/noi-com-dien-nap-roi-ladomax-ha-71160-16-lit-1675481058-2.jpg" class="card-img-top" />
+                <div class="card-body">
+                    <h6>@name</h6>
+                    <p class="text-danger">1.000.000 VNĐ</p>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<h4 class="bg-success text-white p-2 mt-3">Sản phẩm HOT</h4>
+@await Component.InvokeAsync("HotProduct")

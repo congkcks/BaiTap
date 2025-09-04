@@ -1,0 +1,16 @@
+﻿@model List<string>
+
+<div class="row">
+    @foreach (var name in Model)
+    {
+        <div class="col-md-3">
+            <div class="card border-danger mb-3">
+                <img src="https://alobuy.vn/uploads/products/500/noi-com-dien-nap-roi-ladomax-ha-71160-16-lit-1675481058-2.jpg" class="card-img-top" />
+                <div class="card-body">
+                    <h6 class="text-danger">@name</h6>
+                    <p>2.000.000 VNĐ</p>
+                </div>
+            </div>
+        </div>
+    }
+</div>
